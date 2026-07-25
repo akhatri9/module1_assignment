@@ -4,6 +4,10 @@ Anjali Khatri
 INST414
 7/24/2026
 
+The complete Trase Brazil Soy Supply Chain dataset is not included due to GitHub file size limitations.
+
+The full dataset can be downloaded from:
+
 Datasource: https://trase.earth/open-data/datasets/supply-chains-brazil-soy
 
 Lathuillière, M. J., Suavet, C., Biddle, H., Su, N., Prada Moro, Y., Carvalho, T., & Ribeiro, V. (2022). Brazil soy supply chain (2004-2022) (Version 2.6) [Data set]. Trase. https://doi.org/10.48650/DCE3-JJ97
